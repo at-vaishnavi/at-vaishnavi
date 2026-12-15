@@ -1,24 +1,31 @@
+
+<div align="center">
+
 # VAISHNAVI V
 
-**Master of Computer Applications | Aspiring Software Development**
+### Master of Computer Applications | Aspiring Software Developer
 
-Bengaluru, India
+📍 Bengaluru, India
 
-[Portfolio](https://vaishnavi-v-portfolio.netlify.app/) | [LinkedIn](https://www.linkedin.com/in/at-vaishnaviv/) 
+<a href="https://vaishnavi-v-portfolio.netlify.app/">Portfolio</a> •
+<a href="https://www.linkedin.com/in/at-vaishnaviv/">LinkedIn</a>
+
+</div>
 
 ---
 
-### SUMMARY
+## About Me
 
-MCA student, Focused on software development, web application development and data analytics.
+MCA student focused on software development, web application development, and data analytics.
 
-Experienced in developing frontend applications using React.js and working with Java, Python and SQL. Currently expanding technical knowledge in containerization using Docker and data analysis using Microsoft Excel and Power BI.
+Experienced in building frontend applications using React.js, with working knowledge of Java, Python, and SQL. Currently expanding my technical knowledge in containerization using Docker and data analysis using Microsoft Excel and Power BI.
 
+---
 
-### TECHNICAL COMPETENCIES
+## Technical Competencies
 
 | Category | Technologies |
-|---|---|
+|:---|:---|
 | Programming | Java, Python, JavaScript |
 | Frontend Development | HTML5, CSS3, React.js, AngularJS |
 | Database | SQL |
@@ -28,9 +35,16 @@ Experienced in developing frontend applications using React.js and working with 
 
 ---
 
-### CONTACT
+## Connect With Me
 
-Portfolio: https://vaishnavi-v-portfolio.netlify.app/  
-LinkedIn: https://www.linkedin.com/in/at-vaishnaviv/  
-Email: atvaishnaviv@gmail.com
+- **Portfolio:** [vaishnavi-v-portfolio.netlify.app](https://vaishnavi-v-portfolio.netlify.app/)
+- **LinkedIn:** [linkedin.com/in/at-vaishnaviv](https://www.linkedin.com/in/at-vaishnaviv/)
+- **Email:** [atvaishnaviv@gmail.com](mailto:atvaishnaviv@gmail.com)
 
+---
+
+<div align="center">
+
+*Always learning, building, and exploring new technologies.*
+
+</div>
